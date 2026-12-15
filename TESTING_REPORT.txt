@@ -1,0 +1,30 @@
+# Testing Report – Articulus C++ Assignment
+
+## Problem 1 – Circle Rasterization
+
+| Test | Expected result | Status |
+|---|---|---|
+| Display 20 × 20 grid | 400 gray points appear | Passed |
+| Draw circle using mouse | Circle appears | Passed |
+| Select representative points | Selected points appear blue | Passed |
+| Display inner and outer circles | Red circles appear | Passed |
+| Draw a new circle | Previous result resets | Passed |
+
+## Problem 2 – Best-Fit Circle
+
+| Test | Expected result | Status |
+|---|---|---|
+| Display grid | 400 gray points appear | Passed |
+| Select grid points | Selected points turn blue | Passed |
+| Press G with valid points | Best-fit circle is calculated | Passed |
+| Press C | Selections and circle are cleared | Passed |
+| Select fewer than 3 points | Error message is displayed | Passed |
+| Select collinear points | Degenerate-point message is displayed | Passed |
+
+## Build Verification
+
+Both projects were built in Microsoft Visual Studio.
+
+## Conclusion
+
+The required circle rasterization and best-fit circle features were implemented and tested. The programs successfully handled the tested valid and invalid input cases.
