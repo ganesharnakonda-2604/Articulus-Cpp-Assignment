@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\MyCanvas.cpp.obj.dt.obj",
+            "outputs": [
+                "Debug\\MyCanvas.cpp.obj.dt.module.json",
+                "Debug\\MyCanvas.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

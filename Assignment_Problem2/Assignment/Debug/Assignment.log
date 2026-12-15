@@ -1,0 +1,10 @@
+﻿  MyCanvas.cpp
+C:\Users\ganes\Downloads\Assignment\Assignment_Problem2\Assignment\Assignment\Assignment\Canvas.h(40,43): warning C4100: 'y': unreferenced parameter
+  (compiling source file 'MyCanvas.cpp')
+  
+C:\Users\ganes\Downloads\Assignment\Assignment_Problem2\Assignment\Assignment\Assignment\Canvas.h(40,36): warning C4100: 'x': unreferenced parameter
+  (compiling source file 'MyCanvas.cpp')
+  
+C:\Users\ganes\Downloads\Assignment\Assignment_Problem2\Assignment\Assignment\Assignment\MyCanvas.cpp(335,35): warning C4100: 'y': unreferenced parameter
+C:\Users\ganes\Downloads\Assignment\Assignment_Problem2\Assignment\Assignment\Assignment\MyCanvas.cpp(335,28): warning C4100: 'x': unreferenced parameter
+  Assignment.vcxproj -> C:\Users\ganes\Downloads\Assignment\Assignment_Problem2\Assignment\Assignment\Debug\Assignment.exe
